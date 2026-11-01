@@ -228,10 +228,10 @@ Organisé en partenariat avec la Ville de Bellerive-sur-Allier et un large colle
         </p>
 </details><hr></li>
 
-<li><details name="notes"><summary>Jeudi 26 novembre 2026 à Mulhouse (68) – Maison de la Culture Populaire – <span style="color:#5bafb6; font-weight:bold;">Les êtres humaines</span>, 14h et 18h30</summary>
+<li><details name="notes"><summary>Jeudi 26 novembre 2026 à Mulhouse (68) – Maison de Culture Populaire de la Cité – <span style="color:#5bafb6; font-weight:bold;">Les êtres humaines</span>, 14h et 18h30</summary>
 
 <p class="intro-text center-text">
-    Maison de la Culture et du Peuple<br>
+    Maison de Culture Populaire de la Cité<br>
     Foyer & Union St Joseph<br>
     29 Rue du Chanoine Henri Cetty<br>
     68200 Mulhouse<br>
