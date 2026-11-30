@@ -35,21 +35,27 @@ summary:
 </ul>
 
 <div id="tv/radio"></div><br style="margin-bottom:25px">
+<p class="intro-text">Le 19/20 ICI Auvergne - 24 Nov 2026</p>
+<div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/13df3460-bbe3-4d91-9427-ee6884a5b7c2?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
+<hr>
+<p class="intro-text">Le Mag de BrionnaisTV à Chaufailles le 11 Nov 2026</p>
+<div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/3d1a68fe-1094-4152-bbc2-7462c5b6a3c5?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
+<hr>
 <p class="intro-text">Les êtres humaines invitées du JT de France3 Franche-Comté le mercredi 18 mars 2026</p>
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/1945e274-31f0-428b-a804-3f768d20c81b?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div>
-
+<hr>
 <p class="intro-text">Interview de Valérie Gaudissart sur RCF Franche-Comté, le 19 mars 2026, par Chloé Vernet</p>
 <audio controls src="https://rth8.b-cdn.net/RCF_Franche-Comte%CC%81_Chloe%CC%81-Vernet.mp4"></audio>
-
+<hr>
 <p class="intro-text">Reportage France3 du 27 février 2026&nbsp;:&nbsp;</p>
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/275ec5b7-e7d0-4f90-86a1-1a22cb4d20c4?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div>
-
+<hr>
 <div id="media"></div><br style="margin-bottom:15px;">
 
 <p class="intro-text">Et voici notre toute dernière bande-annonce, filmée le 25 novembre 2025 au Théâtre Le Palace à Cuisery</p>
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/eed31e47-9253-40ed-ba64-bd722a41b6c5?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div><br>
 
-
+<hr>
 <p class="intro-text">Les êtres Humaines en répétition le 20 octobre 2025</p>
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/67fbdcea-f4d8-41b1-a54d-350a878a3d18?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe></div>
 <p class="cite">Captation réalisée par Mickaël Pillisio</p>
