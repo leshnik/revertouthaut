@@ -35,7 +35,7 @@ summary:
 </ul>
 
 <div id="tv/radio"></div><br style="margin-bottom:25px">
-<p class="intro-text">Le 19/20 ICI Auvergne - 24 Nov 2026</p>
+<p class="intro-text">France 3 Auvergne-Rhône-Alpes - 19/20 ICI Auvergne - 24 Nov 2026</p>
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://iframe.mediadelivery.net/embed/13613/13df3460-bbe3-4d91-9427-ee6884a5b7c2?autoplay=false&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 <hr>
 <p class="intro-text">Le Mag de BrionnaisTV à Chaufailles le 11 Nov 2026</p>
