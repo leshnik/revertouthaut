@@ -4,6 +4,47 @@ title: journal de bord
 summary: 
 ---
 <h1>journal de bord</h1>
+<h2>novembre 2026</h2>
+<p class="intro-text">
+Eh bien quelle aventure !</p>
+<p class="intro-text">Les Etres Humaines étaient sur les routes depuis début novembre. 
+D’abord en résidence de deux semaines à Chauffailles à l’invitation de la ville. Nous avons pu accueillir une vingtaine de personnes lors d’ateliers artistiques où elles ont pu exprimer par le biais de la peinture, de l’argile, de la composition d'une chanson, du collage et de la fabrication de badges, leur vécu de victimes de violences conjugales. </p>
+<div class="center-max600-block">
+<img src="https://ik.imagekit.io/eownvzurl/IMG20261109162741_CK8kDl68J.jpg">
+</div>
+
+<p class="intro-text">Nous avons pu par ces rencontres explorer et chercher des pistes d’accompagnements pour des victimes vivant en milieu rural et confrontées encore plus à l’isolement. Nous avons aussi accueilli des personnes victimes et porteuses d’un handicap et avons sortir de l’ombre ce tabou : oui il peut y avoir un lien entre handicap et violences intra-familiales. Voilà tout un champ d’actions à inventer…</p>
+
+<div class="center-max600-block">
+  <img src="https://ik.imagekit.io/eownvzurl/IMG20261109162800-1_DMY_oAvBV.jpg">
+
+</div>
+<!-- Mettre deux photos (argile / fresque) -->
+
+<p class="intro-text">Nous avons joué à Chauffailles pour des lycéens, collégiens et le tout public, nous avons aussi ouvert nos portes lors d’une répétition publique.<br>
+Et après cette résidence très intense, direction l’Allier ! Où nous avons donné 5 représentations, à Montluçon, Yzeure et Bellerive sur Allier, co-organisées avec la Délégation aux Droits des Femmes de l’Allier et l’Observatoire de luttes contre les violences conjugales. Et quel accueil dans ce département ! Des salles combles ! et des échanges passionnants avec plusieurs centaines de travailleur.ses sociales, des magistrats, des hauts fonctionnaires, des gendarmes, et avec plusieurs centaines de jeunes.</p>
+<div class="center-max600-block">
+  <img src="https://ik.imagekit.io/eownvzurl/IMG-20261205-WA0009_Tbh6wzMAbU.jpg">
+</div>
+
+<p class="intro-text">Et au milieu de notre tournée dans l’Allier, nous sommes parties direction Mulhouse, à l’invitation de la ville. Où nous attendaient là-bas 300 lycéens et là aussi de beaux échanges, et des questions pertinentes. <br>
+Les représentations avec ces jeunes sont toujours particulièrement émouvantes, car nombre d’entre elles et eux sont concernées, témoins de violences intra-familiales, et nous accueillons parfois pour la première fois leurs confidences. </p>
+<div class="center-max600-block">
+  <img src="https://ik.imagekit.io/eownvzurl/IMG-20261208-WA0015_BrFt8eOKf.jpg">
+</div>
+<p class="intro-text">Et puis, nous sommes allées à Besançon, accueillies par Solidarité Femmes Besançon, dans la très belle salle du Théâtre Ledoux, pour deux représentations magnifiques aussi et archi combles ! <br>
+Et enfin, nous avons posé nos valises et notre décor pour les deux derniers jours de la tournée à Macon, au Théâtre, pour 4 représentations organisées par le Réseau Vif du Maconnais Beaujolais Agglomération, où nous avons joué devant 1000 personnes dont la moitié de jeunes. 
+Quelle fin de tournée ! <br>
+En tout : 16 représentations, 5000 spectateurs mais au-delà des chiffres, nous restent tant de souvenirs, de visages, de paroles entendues, d’intensité sur scène et dans les coulisses, de silences dans le public tellement à l’écoute, et l’impression que ce travail de prévention ne fait que commencer…</p>
+<div class="center-max600-block">
+  <img src="https://ik.imagekit.io/eownvzurl/WhatsApp%20Image%202026-12-02%20at%2007.43.07_O8YnDREEDL.jpeg">
+</div>
+
+<p class="intro-text">Au milieu de la tournée, nous sommes allées lire quelques extraits du spectacle et trois témoignages lors de la Journée de lutte contre les violences intra-familiales organisée par le Conseil Départemental 71 le 23 novembre à Viré.</p>
+
+<p class="intro-text">L’impact du spectacle sur les spectateur.ices, sur les personnes sur scène ne peut pas se mesurer tout à fait aujourd’hui même si des choses visibles apparaissent. C’est sur le moyen et le long terme que des prises de conscience, des déplacements intérieurs, un retour de la confiance en soi et aux autres pourra s’effectuer. <br>
+Encore bravo à toute l’équipe des Etres Humaines, nous étions 14 en tournée, ce fut un très beau voyage, à la découverte de villes, de nouvelles personnes, et d’une part de nous-mêmes…
+</p>
 <h2>octobre 2026</h2>
 <p class="intro-text">
 Mission accomplie pour ce mois d’octobre !<br>
