@@ -14,7 +14,7 @@ D’abord en résidence de deux semaines à Chauffailles à l’invitation de la
   <img src="https://ik.imagekit.io/eownvzurl/IMG20261109162741_CK8kDl68J.jpg">
 </div>
 
-<p class="intro-text">Nous avons pu par ces rencontres explorer et chercher des pistes d’accompagnements pour des victimes vivant en milieu rural et confrontées encore plus à l’isolement. Nous avons aussi accueilli des personnes victimes et porteuses d’un handicap et avons sortir de l’ombre ce tabou : oui il peut y avoir un lien entre handicap et violences intra-familiales. Voilà tout un champ d’actions à inventer…</p>
+<p class="intro-text">Nous avons pu par ces rencontres explorer et chercher des pistes d’accompagnements pour des victimes vivant en milieu rural et confrontées encore plus à l’isolement. Nous avons aussi accueilli des personnes victimes et porteuses d’un handicap et avons sorti de l’ombre ce tabou : oui il peut y avoir un lien entre handicap et violences intra-familiales. Voilà tout un champ d’actions à inventer…</p>
 
 <div class="center-max600-block">
   <img src="https://ik.imagekit.io/eownvzurl/IMG20261109162800-1_DMY_oAvBV.jpg">
